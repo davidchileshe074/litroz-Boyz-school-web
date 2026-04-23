@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Litroz Boyz School | Shaping Future Innovators</title>
+    <meta name="description" content="Litroz Boyz School focuses on practical learning and scientific experiments to foster critical thinking and curiosity in students.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Icons (Material Symbols) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        /* Preloader Styles */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--primary-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease-out, visibility 0.5s;
+        }
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--secondary-color);
+            animation: spin 1s ease-in-out infinite;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        #preloader.fade-out {
+            opacity: 0;
+            visibility: hidden;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <!-- Sticky Announcement Bar -->
+        <div class="announcement-bar">
+            <div class="container">
+                <span>Holiday Tuitions for All Grades Now Open!</span>
+                <a href="tuition.html">Register Today <span class="material-symbols-outlined" style="font-size: 1.2rem; vertical-align: middle;">arrow_right_alt</span></a>
+            </div>
+        </div>
+
+        <div class="nav-main">
+            <div class="container nav-container">
+                <a href="index.html" class="logo">
+                    <span class="material-symbols-outlined" style="font-size: 2rem;">school</span> LITROZ <span>BOYZ</span>
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-btns">
+                    <a href="contact.html" class="btn btn-primary">Enroll Now</a>
+                    <div class="mobile-menu-btn">
+                        <span class="material-symbols-outlined">menu</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Assets/learning.jpg');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Assets/surround.jpg');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('Assets/present.jpg');"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <h1>Shaping Future Innovators Through <span>Practical Learning</span></h1>
+                <p>We believe that experiments are crucial because they transform abstract concepts into tangible, hands-on experiences that increase retention and foster critical thinking.</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn btn-primary">Enroll Your Child</a>
+                    <a href="tuition.html" class="btn btn-secondary">Holiday Tuition</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Highlights -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center" style="text-align: center; margin-bottom: 60px;">
+                <h2 data-aos="fade-up">Why Choose Litroz Boyz?</h2>
+                <p data-aos="fade-up" data-aos-delay="100">Providing a foundation for academic excellence and innovation.</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="card" data-aos="zoom-in">
+                    <span class="material-symbols-outlined" style="font-size: 3.5rem; color: var(--secondary-color); margin-bottom: 20px;">science</span>
+                    <h3>Hands-on Experiments</h3>
+                    <p>Science is best learned by doing. Our curriculum is built around practical application.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                    <span class="material-symbols-outlined" style="font-size: 3.5rem; color: var(--secondary-color); margin-bottom: 20px;">calendar_month</span>
+                    <h3>Holiday Programs</h3>
+                    <p>Intensive tuition and revision programs during holidays for all grades.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                    <span class="material-symbols-outlined" style="font-size: 3.5rem; color: var(--secondary-color); margin-bottom: 20px;">groups</span>
+                    <h3>Expert Teachers</h3>
+                    <p>Our dedicated staff are experts in their fields, committed to student success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Message Section -->
+    <section class="section-padding" style="background-color: var(--primary-color); color: white;">
+        <div class="container">
+            <div class="message-box" style="text-align: center; max-width: 900px; margin: 0 auto;">
+                <span class="material-symbols-outlined" style="font-size: 4rem; opacity: 0.3;">format_quote</span>
+                <h2 style="font-size: 2.5rem; font-style: italic; margin: 20px 0;" data-aos="fade-up">
+                    “Experiments are crucial because they transform abstract concepts into tangible, hands-on experiences that increase retention, foster critical thinking, and spark curiosity.”
+                </h2>
+                <p data-aos="fade-up" data-aos-delay="200">— Litroz Boyz Educational Philosophy</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Counters -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number counter" data-target="500">0</span>
+                    <p>Students Enrolled</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number counter" data-target="15">0</span>
+                    <p>Years of Excellence</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number counter" data-target="100">0</span>
+                    <p>Science Projects</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number counter" data-target="98">0</span>
+                    <p>% Success Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="glass" style="padding: 60px; border-radius: 30px; background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); color: white; text-align: center;" data-aos="flip-up">
+                <h2>Join the Litroz Boyz Family Today!</h2>
+                <p style="margin: 20px 0 40px;">Empowering students with the tools they need for a bright future.</p>
+                <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="logo footer-logo" style="color: white;">
+                        <span class="material-symbols-outlined" style="font-size: 2rem;">school</span> LITROZ <span>BOYZ</span>
+                    </div>
+                    <p>Transforming abstract concepts into tangible experiences since 2009.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Academics</a></li>
+                        <li><a href="announcements.html">Latest News</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="tuition.html">Holiday Tuition</a></li>
+                        <li><a href="programs.html">Science Fair</a></li>
+                        <li><a href="programs.html">Exam Prep</a></li>
+                        <li><a href="programs.html">Sports Club</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <p><span class="material-symbols-outlined" style="font-size: 1.2rem; vertical-align: middle;">call</span> +260 966 276102</p>
+                    <p><span class="material-symbols-outlined" style="font-size: 1.2rem; vertical-align: middle;">mail</span> litrozboyzschool@gmail.com</p>
+                    <p><span class="material-symbols-outlined" style="font-size: 1.2rem; vertical-align: middle;">location_on</span> Lusaka, Zambia</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Litroz Boyz School. All Rights Reserved. Designed for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
