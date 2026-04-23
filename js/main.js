@@ -1,21 +1,43 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // ─── Dynamic Header Height ───────────────────────────────────────────────
+    // Measures the real header height (nav + announcement bar) and sets it as
+    // a CSS variable so .hero and .page-header always clear the fixed header.
+    const header = document.querySelector('header');
+
+    function setHeaderOffset() {
+        if (header) {
+            const h = header.offsetHeight;
+            document.documentElement.style.setProperty('--real-header-height', h + 'px');
+        }
+    }
+
+    setHeaderOffset();
+    window.addEventListener('resize', setHeaderOffset);
+
     // Preloader
     const preloader = document.getElementById('preloader');
     if (preloader) {
         window.addEventListener('load', () => {
             setTimeout(() => {
                 preloader.classList.add('fade-out');
+                // Recalculate after preloader gone in case layout shifted
+                setHeaderOffset();
             }, 500);
         });
     }
 
-    // Sticky Header
-    const header = document.querySelector('header');
+    // Sticky Header — also recalculate offset after announcement bar toggles
     window.addEventListener('scroll', () => {
+        const wasScrolled = header.classList.contains('scrolled');
         if (window.scrollY > 50) {
             header.classList.add('scrolled');
         } else {
             header.classList.remove('scrolled');
+        }
+        // Recalculate only when state actually changed
+        if (wasScrolled !== header.classList.contains('scrolled')) {
+            // Small delay to let CSS transition finish before measuring
+            setTimeout(setHeaderOffset, 350);
         }
     });
 
